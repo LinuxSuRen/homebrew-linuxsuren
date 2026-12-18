@@ -5,14 +5,14 @@
 class Hd < Formula
   desc "HTTP download tool"
   homepage "https://github.com/linuxsuren/http-downloader"
-  version "0.0.104"
+  version "0.1.0"
 
   depends_on "bash-completion" => :optional
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/LinuxSuRen/http-downloader/releases/download/v0.0.104/hd-darwin-arm64.tar.gz"
-      sha256 "ab8b335bbdeb98b265b08d1161655f88b6f7b7c3d8741dd07dea8561e3d15e19"
+      url "https://github.com/LinuxSuRen/http-downloader/releases/download/v0.1.0/hd-darwin-arm64.tar.gz"
+      sha256 "fa1ec860a321acd99ad2c346a29bb8dc1acb48ba9ed93ffdacd20078630aec52"
 
       def install
         bin.install name
@@ -21,8 +21,8 @@ class Hd < Formula
       end
     end
     if Hardware::CPU.intel?
-      url "https://github.com/LinuxSuRen/http-downloader/releases/download/v0.0.104/hd-darwin-amd64.tar.gz"
-      sha256 "a8a3f10edddd6fb006a55bdc2d280538c0be7065c90f52f49406c07a26ea47a6"
+      url "https://github.com/LinuxSuRen/http-downloader/releases/download/v0.1.0/hd-darwin-amd64.tar.gz"
+      sha256 "7e33cf03126b517554c1b21187ea07f0441611fa7925ddc0fdff6a4f79b96b45"
 
       def install
         bin.install name
@@ -34,8 +34,8 @@ class Hd < Formula
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/LinuxSuRen/http-downloader/releases/download/v0.0.104/hd-linux-arm64.tar.gz"
-      sha256 "6d5bc932fd93ec47a174f8d161b37d43b45d676a7cd882b59a2f5f68280588b1"
+      url "https://github.com/LinuxSuRen/http-downloader/releases/download/v0.1.0/hd-linux-arm64.tar.gz"
+      sha256 "77009390b4462d81b316f5a9b34307e32a5ec48b540b646d63d971645a2fd785"
 
       def install
         bin.install name
@@ -44,8 +44,8 @@ class Hd < Formula
       end
     end
     if Hardware::CPU.intel?
-      url "https://github.com/LinuxSuRen/http-downloader/releases/download/v0.0.104/hd-linux-amd64.tar.gz"
-      sha256 "2b2b5f91406d11ea75051462e13b4b022c01bce821725ff74b6dc17bc82a2f54"
+      url "https://github.com/LinuxSuRen/http-downloader/releases/download/v0.1.0/hd-linux-amd64.tar.gz"
+      sha256 "ed1f40d212d043914cbf3ff55bf5a4d778b5b01e5745b89fee022ffa1ba88d11"
 
       def install
         bin.install name
@@ -54,8 +54,8 @@ class Hd < Formula
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/LinuxSuRen/http-downloader/releases/download/v0.0.104/hd-linux-arm6.tar.gz"
-      sha256 "f9c0ddd51b9281f34f32feb5872776b5967fd3ceac1165fc6712cceb8f096d2a"
+      url "https://github.com/LinuxSuRen/http-downloader/releases/download/v0.1.0/hd-linux-arm6.tar.gz"
+      sha256 "6c6ade4e67d0a59d59e6807e5c97675d9958253f1b9dff7a57bd5c1e616e1fd7"
 
       def install
         bin.install name
